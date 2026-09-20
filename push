@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 git add .
-git commit -m 'chore(deps): update'
+git commit -m 'chore(deps): update dependencies'
 git push origin master
 
 echo "✅ Done"

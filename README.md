@@ -1,1 +1,1 @@
-# Neovim Config
+# Neovim Setup
