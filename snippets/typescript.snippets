@@ -1,0 +1,36 @@
+snippet log
+	console.log($1)
+
+snippet vitest
+	// @vitest-environment happy-dom
+	
+	import { describe, it, expect, suite, beforeEach } from 'vitest'
+	import { createPinia, setActivePinia } from 'pinia'
+	import { mount } from '@vue/test-utils'
+	
+	describe('$1', () => {
+	    beforeEach(() => {
+	        localStorage.clear()
+	        setActivePinia(createPinia())
+	    })
+	
+	    $2
+	})
+
+snippet it
+	it('$1', () => {
+	    $2
+	})
+
+snippet itasync
+	it('$1', async () => {
+	    $2
+	})
+
+snippet suite
+	suite('$1', () => {
+	    $2
+	})
+
+snippet itskip
+	it.skip('$1', () => {})

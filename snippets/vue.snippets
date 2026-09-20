@@ -1,0 +1,28 @@
+snippet log
+	console.log($1)
+
+snippet prop
+	type Props = {
+	    $1
+	}
+	
+	const props = defineProps<Props>()
+
+snippet propinline
+	const props = defineProps<{
+	    $1
+	}>()
+
+snippet scriptsetup
+	<script setup lang="ts">
+	$1
+	</script>
+	
+	<template>
+	    $2
+	</template>
+
+snippet emit
+	const emit = defineEmits<{
+	    (e: '$1'): void
+	}>()

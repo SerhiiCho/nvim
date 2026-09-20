@@ -1,0 +1,72 @@
+snippet func
+	function $1($2): $3 {
+	    $4
+	}
+
+snippet pubf
+	public function $1($2): $3
+	{
+	    $4
+	}
+
+snippet __con
+	public function __construct($1)
+	{
+	    $2
+	}
+
+snippet prif
+	private function $1($2): $3
+	{
+	    $4
+	}
+
+snippet prof
+	protected function $1($2): $3
+	{
+	    $4
+	}
+
+snippet <?php
+	<?php
+	
+	declare(strict_types=1);
+	
+	$1
+
+snippet setup
+	public function setUp(): void
+	{
+	    parent::setUp();
+	    $1
+	}
+
+snippet tear
+	public function tearDown(): void
+	{
+	    $1
+	    parent::tearDown();
+	}
+
+snippet test
+	public function test$1(): void
+	{
+	    $2
+	}
+
+snippet pest
+	test('$1', function () {)
+	    $2
+	});
+
+snippet class
+	class $1
+	{
+	    $2
+	}
+
+snippet interface
+	interface $1
+	{
+	    $2
+	}

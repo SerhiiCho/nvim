@@ -1,0 +1,27 @@
+snippet vardump
+	fmt.Printf("-------> $1 %#v\\n", $2)
+
+snippet meth
+	func ($1) $2($3) $4{
+	    $5
+	}
+
+snippet func
+	func $1($2) $3{
+	    $4
+	}
+
+snippet iferr
+	if err != nil {
+	    $1
+	}
+
+snippet test
+	func Test$1(t *testing.T) {
+	    $2
+	}
+
+snippet bench
+	func Benchmark$1(b *testing.B) {
+	    $2
+	}
