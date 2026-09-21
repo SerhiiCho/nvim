@@ -27,7 +27,7 @@ return {
 
             -- Load my custom snippets
             require("luasnip.loaders.from_snipmate").lazy_load({
-                paths = { "~/dotfiles/.config/nvim/snippets" },
+                paths = { "~/.config/nvim/snippets" },
             })
 
             cmp.setup({

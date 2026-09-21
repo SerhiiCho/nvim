@@ -3,17 +3,17 @@
 -- https://github.com/neovim/nvim-lspconfig
 
 local servers = {
-    "vue_ls",                -- vue 3
-    "lua_ls",                -- lua
-    "ts_ls",                 -- typescript
-    "html",                  -- html
-    "cssls",                 -- css
-    "tailwindcss",           -- tailwindcss
-    "intelephense",          -- php
-    "somesass_ls",           -- sass
-    "bashls",                -- bash
-    "yamlls",                -- yaml
-    "gopls",                 -- go
+    "vue_ls",       -- vue 3
+    "lua_ls",       -- lua
+    "ts_ls",        -- typescript
+    "html",         -- html
+    "cssls",        -- css
+    "tailwindcss",  -- tailwindcss
+    "intelephense", -- php
+    "somesass_ls",  -- sass
+    "bashls",       -- bash
+    "yamlls",       -- yaml
+    "gopls",        -- go
     "emmet_language_server",
 }
 
@@ -53,8 +53,20 @@ return {
 
             local cap = require("cmp_nvim_lsp").default_capabilities()
 
+            vim.lsp.config('tailwindcss', {
+                filetypes = { 'html', 'css', 'javascript', 'typescript', 'vue', 'textwire' },
+                settings = {
+                    tailwindCSS = {
+                        includeLanguages = {
+                            textwire = "html",
+                        },
+                    },
+                },
+                on_attach = att,
+                capabilities = cap,
+            })
+
             vim.lsp.config('cssls', { on_attach = att, capabilities = cap })
-            vim.lsp.config('tailwindcss', { on_attach = att, capabilities = cap })
             vim.lsp.config('somesass_ls', { on_attach = att, capabilities = cap })
             vim.lsp.config('bashls', { on_attach = att, capabilities = cap })
 

@@ -16,7 +16,7 @@ return {
             "~/www/open/textwire/*",
             "~/www/open/timeago/*",
             "~/www/open/wp-pager/*",
-            "~/dotfiles/.config/nvim",
+            "~/.config/nvim",
         },
         picker = {
             type = "telescope",
