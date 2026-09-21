@@ -66,15 +66,7 @@ return {
             require("core.lsp.lua").configure(att, cap)
             require("core.lsp.php").configure(att, cap)
             require("core.lsp.ts").configure(att, cap)
-
-            local compose_file = vim.fn.getcwd() .. '/compose.yml'
-            local is_containerized_project = vim.fn.filereadable(compose_file) == 1
-
-            if is_containerized_project then
-                require("core.lsp.go").configure(att, cap)
-            else
-                vim.lsp.config('gopls', { on_attach = att, capabilities = cap })
-            end
+            require("core.lsp.go").configure(att, cap)
         end,
     },
 }
