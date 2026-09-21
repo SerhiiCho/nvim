@@ -1,5 +1,5 @@
 require("core.vim_options") -- should be first
---require("core.golang")
+require("core.golang")
 require("core.mappings")
 require("core.system_theme")
 require("core.autocmd")
