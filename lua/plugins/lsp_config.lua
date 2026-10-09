@@ -41,7 +41,19 @@ return {
                 opts.buffer = bufnr
 
                 vim.keymap.set("n", "K", vim.lsp.buf.hover, opts)
-                vim.keymap.set("n", "gd", vim.lsp.buf.definition, opts)
+                vim.keymap.set("n", "gd", function()
+                    vim.lsp.buf.definition({
+                        on_list = function(options)
+                            if #options.items == 0 then
+                                vim.notify("No definition found", vim.log.levels.WARN)
+                                return
+                            end
+                            vim.fn.setqflist({}, " ", { title = options.title, items = options.items })
+                            vim.cmd("cfirst")
+                            vim.cmd("cclose")
+                        end,
+                    })
+                end, opts)
                 vim.keymap.set("n", "gr", vim.lsp.buf.references, opts)
                 vim.keymap.set("n", "gi", vim.lsp.buf.implementation, opts)
                 vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, opts)
