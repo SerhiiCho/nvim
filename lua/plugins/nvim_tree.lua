@@ -15,7 +15,7 @@ return {
             },
             view = {
                 relativenumber = true,
-                width = 35,
+                width = 40,
             },
             renderer = {
                 special_files = {},
