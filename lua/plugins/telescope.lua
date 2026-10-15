@@ -56,12 +56,14 @@ return {
         vim.keymap.set("n", "<C-p>", function()
             builtin.find_files({
                 hidden = true,
-                file_ignore_patterns = {"^.git/", "^.vscode/"}
+                file_ignore_patterns = { "^.git/", "^.vscode/" }
             })
         end, get_opts("[S]earch [F]iles"))
+
         vim.keymap.set("n", "<leader>sw", builtin.grep_string, get_opts("[S]earch [B]uffers"))
         vim.keymap.set("n", "<leader>sh", builtin.help_tags, get_opts("[S]earch [H]elp"))
         vim.keymap.set("n", "<leader>sd", builtin.diagnostics, get_opts("[S]earch [D]iagnostics"))
+        vim.keymap.set('n', '<leader>sc', builtin.git_status, get_opts('[S]earch [C]canges'))
 
         vim.keymap.set("n", "<leader>sg", function()
             builtin.live_grep({
