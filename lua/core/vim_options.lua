@@ -64,6 +64,11 @@ vim.opt.cursorline = true
 -- Minimal number of screen lines to keep above and below the cursor
 vim.opt.scrolloff = 12
 
+-- Smoother mouse wheel / trackpad scrolling
+vim.opt.mouse = "a"
+vim.opt.mousescroll = "ver:2,hor:6"
+vim.opt.smoothscroll = true
+
 -- Hightlight all search results
 vim.opt.hlsearch = true
 
