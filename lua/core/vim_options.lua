@@ -66,7 +66,7 @@ vim.opt.scrolloff = 12
 
 -- Smoother mouse wheel / trackpad scrolling
 vim.opt.mouse = "a"
-vim.opt.mousescroll = "ver:2,hor:6"
+vim.opt.mousescroll = "ver:1,hor:6"
 vim.opt.smoothscroll = true
 
 -- Hightlight all search results
