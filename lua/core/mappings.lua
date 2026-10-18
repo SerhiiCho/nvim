@@ -16,9 +16,6 @@ vim.keymap.set("n", "<C-k>", ":cprev<cr>")
 
 vim.keymap.set("n", "<Esc>", "<C-\\><C-n>")
 
--- Git
-vim.keymap.set("n", "<leader>ga", ":!git add %<cr>", { desc = "[G]it [A]dd current file", noremap = true, silent = true })
-
 -- Excecute files for different languages
 vim.keymap.set("n", ",,", ":w | !php %<cr>", { noremap = true, silent = true })
 vim.keymap.set("n", ",py", ":w | !python3 %<cr>", { noremap = true, silent = true })
