@@ -39,10 +39,6 @@ return {
                     desc = "[G]it [S]tage/Unstage the hunk under the cursor",
                 })
 
-                map("n", "<leader>ga", gitsigns.stage_buffer, {
-                    desc = "[G]it [A]dd/stage the whole file",
-                })
-
                 map("n", "<leader>gr", gitsigns.reset_hunk, {
                     desc = "[G]it [R]eset the hunk under the cursor",
                 })
