@@ -2,8 +2,10 @@ local M = {}
 
 ---@return boolean
 local function uses_containers()
-    local compose_file = vim.fn.getcwd() .. '/compose.yml'
-    return vim.fn.filereadable(compose_file) == 1
+    -- TODO: disable containers temporary
+    return false
+    -- local compose_file = vim.fn.getcwd() .. '/compose.yml'
+    -- return vim.fn.filereadable(compose_file) == 1
 end
 
 function M.configure(att, cap)
