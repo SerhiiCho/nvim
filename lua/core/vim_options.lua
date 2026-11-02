@@ -93,10 +93,10 @@ vim.opt.smartindent = true
 vim.o.foldenable = false
 
 -- Dispay Whitespace Characters
-vim.opt.list = true
-vim.opt.listchars = {
-	tab = "» ",
-	trail = "⋅",
-	nbsp = "␣",
-	space = "⋅",
-}
+vim.opt.list = false
+-- vim.opt.listchars = {
+-- 	tab = "» ",
+-- 	trail = "⋅",
+-- 	nbsp = "␣",
+-- 	space = "⋅",
+-- }
