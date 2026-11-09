@@ -39,6 +39,10 @@ return {
                     desc = "[G]it [S]tage/Unstage the hunk under the cursor",
                 })
 
+                map("v", "<leader>gss", function()
+                    gitsigns.stage_hunk({ vim.fn.line("."), vim.fn.line("v") })
+                end, { desc = "[G]it [S]tage [S]elected lines" })
+
                 map("n", "<leader>gr", gitsigns.reset_hunk, {
                     desc = "[G]it [R]eset the hunk under the cursor",
                 })
