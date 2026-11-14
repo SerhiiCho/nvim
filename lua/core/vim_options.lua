@@ -41,7 +41,6 @@ vim.opt.signcolumn = "yes"
 
 -- A nice way to keep your code within a certain width
 vim.opt.colorcolumn = "80"
-
 -- VIM update time (200 is fine for most users)
 vim.opt.updatetime = 100
 
@@ -88,6 +87,9 @@ vim.opt.shiftwidth = 4
 vim.opt.expandtab = true
 vim.opt_local.expandtab = true
 vim.opt.smartindent = true
+
+-- Git Diff
+vim.opt.diffopt:append('context:99999')
 
 -- Don't fold chunks of text
 vim.o.foldenable = false
