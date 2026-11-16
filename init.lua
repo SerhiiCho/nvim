@@ -10,6 +10,6 @@ require("core.tabs_spaces")
 require("core.status_line")
 
 -- Preserve syntax highlight in Gitdiff tool
-vim.api.nvim_set_hl(0, 'DiffAdd', { bg = "#263328" })
+--vim.api.nvim_set_hl(0, 'DiffAdd', { bg = "#263328" })
 
 vim.cmd(":Copilot disable")
