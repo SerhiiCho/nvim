@@ -1,5 +1,5 @@
 return {
-    "https://codeberg.org/textwire/textwire.nvim",
+    "textwire/textwire.nvim",
     dependencies = {
         "nvim-treesitter/nvim-treesitter",
     },
