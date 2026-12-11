@@ -2,6 +2,7 @@
 vim.g.mapleader = " "
 
 -- Nerd Font
+-- nice
 vim.g.have_nerd_font = false
 
 vim.g.mapleader = " "
